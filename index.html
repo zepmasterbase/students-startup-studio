@@ -4,33 +4,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101D30">
 
-  <title>Student Startup Studio | Business Launch & Growth Studio</title>
-
-  <meta name="description" content="Student Startup Studio helps entrepreneurs, students, startups and small businesses build, launch and grow through business strategy, branding, websites and practical digital tools.">
-
-  <meta name="keywords" content="startup consulting South Africa, business launch, website development, business strategy, student entrepreneurs, small business growth">
-
-  <meta name="theme-color" content="#14243b">
+  <title>MARKORA | Business Moves Here.</title>
+  <meta name="description" content="MARKORA is a business commerce marketplace connecting entrepreneurs, startups and business owners with products, services, tools and opportunities to build and grow.">
+  <meta name="keywords" content="business marketplace, startup tools, business services, entrepreneurs, business products, Africa business marketplace">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <style>
     :root {
-      --navy: #14243b;
-      --navy-dark: #0d192b;
-      --gold: #c99b45;
-      --gold-light: #f7f0e3;
-      --text: #263449;
-      --muted: #718096;
-      --border: #e5e9ef;
-      --background: #f8f9fb;
-      --white: #ffffff;
-      --green: #18794e;
-      --radius: 15px;
+      --navy: #101D30;
+      --navy2: #172941;
+      --lime: #D6FF55;
+      --white: #FFFFFF;
+      --grey: #EEF1F5;
+      --muted: #687486;
+      --border: #E5E9EF;
+      --black: #17202C;
+      --radius: 18px;
+      --shadow: 0 12px 35px rgba(16,29,48,.07);
     }
 
     * {
@@ -39,15 +34,13 @@
       box-sizing: border-box;
     }
 
-    html {
-      scroll-behavior: smooth;
-    }
+    html { scroll-behavior: smooth; }
 
     body {
       font-family: 'DM Sans', sans-serif;
-      color: var(--text);
       background: var(--white);
-      line-height: 1.65;
+      color: var(--black);
+      line-height: 1.6;
     }
 
     a {
@@ -55,164 +48,115 @@
       text-decoration: none;
     }
 
-    button {
-      font: inherit;
-    }
+    button { font-family: inherit; }
 
     .container {
-      width: min(1160px, 92%);
+      width: min(1160px, 91%);
       margin: auto;
     }
 
-    h1, h2, h3, h4 {
-      font-family: 'Manrope', sans-serif;
+    .announcement {
+      background: var(--lime);
       color: var(--navy);
-    }
-
-    .section {
-      padding: 85px 0;
-    }
-
-    .section-heading {
-      max-width: 680px;
-      margin-bottom: 40px;
-    }
-
-    .eyebrow {
-      display: inline-block;
-      color: var(--gold);
-      font-size: 11px;
+      text-align: center;
+      padding: 9px 15px;
+      font-size: 12px;
       font-weight: 800;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      margin-bottom: 12px;
+      letter-spacing: .5px;
     }
-
-    .section-heading h2 {
-      font-size: clamp(28px, 4vw, 39px);
-      line-height: 1.2;
-      letter-spacing: -1px;
-      margin-bottom: 13px;
-    }
-
-    .section-heading p {
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      border-radius: 8px;
-      padding: 13px 21px;
-      font-size: 13px;
-      font-weight: 800;
-      transition: .2s;
-      cursor: pointer;
-      border: 1px solid transparent;
-    }
-
-    .btn-primary {
-      background: var(--navy);
-      color: white;
-    }
-
-    .btn-primary:hover {
-      background: var(--navy-dark);
-      transform: translateY(-2px);
-    }
-
-    .btn-gold {
-      background: var(--gold);
-      color: white;
-    }
-
-    .btn-gold:hover {
-      background: #b88a35;
-      transform: translateY(-2px);
-    }
-
-    .btn-outline {
-      border-color: var(--navy);
-      color: var(--navy);
-      background: transparent;
-    }
-
-    .btn-outline:hover {
-      background: var(--navy);
-      color: white;
-    }
-
-    /* HEADER */
 
     header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(255,255,255,.97);
-      border-bottom: 1px solid var(--border);
-      backdrop-filter: blur(12px);
     }
 
-    .nav {
+    .navbar {
+      min-height: 78px;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      min-height: 78px;
-      gap: 20px;
+      gap: 25px;
     }
 
     .logo {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 27px;
+      font-weight: 700;
+      letter-spacing: -1.5px;
       color: var(--navy);
-      font-family: 'Manrope', sans-serif;
-      font-size: 18px;
-      font-weight: 800;
-      letter-spacing: -.7px;
-      line-height: 1.2;
+      white-space: nowrap;
     }
 
-    .logo span {
+    .logo span { color: #8EBA18; }
+
+    .logo small {
       display: block;
-      color: var(--gold);
+      font-family: 'DM Sans', sans-serif;
       font-size: 9px;
-      letter-spacing: 2px;
-      margin-top: 4px;
+      letter-spacing: 3px;
+      font-weight: 700;
+      margin-top: -5px;
+      color: var(--muted);
     }
 
     .nav-links {
       display: flex;
       align-items: center;
       gap: 25px;
-    }
-
-    .nav-links a {
-      font-size: 12px;
+      font-size: 13px;
       font-weight: 700;
-      color: var(--text);
+      color: #526074;
     }
 
-    .nav-links a:hover {
-      color: var(--gold);
+    .nav-links a:hover { color: #719600; }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
     }
 
-    .nav-links .nav-cta {
+    .btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 20px;
+      border-radius: 9px;
+      font-size: 13px;
+      font-weight: 800;
+      transition: .2s;
+      border: 1px solid transparent;
+      cursor: pointer;
+    }
+
+    .btn:hover { transform: translateY(-2px); }
+
+    .btn-primary {
+      background: var(--lime);
+      color: var(--navy);
+    }
+
+    .btn-primary:hover { background: #c8f23f; }
+
+    .btn-dark {
       background: var(--navy);
       color: white;
-      padding: 11px 16px;
-      border-radius: 7px;
     }
 
-    .nav-links .nav-cta:hover {
-      color: white;
-      background: var(--gold);
+    .btn-outline {
+      border-color: #D7DDE5;
+      color: var(--navy);
+      background: white;
     }
 
     .menu-toggle {
       display: none;
       border: 0;
-      background: none;
+      background: transparent;
       color: var(--navy);
       font-size: 25px;
       cursor: pointer;
@@ -221,38 +165,61 @@
     /* HERO */
 
     .hero {
-      background: #fbfaf7;
-      padding: 75px 0 80px;
+      background: var(--navy);
+      color: white;
+      padding: 100px 0 90px;
       overflow: hidden;
+      position: relative;
+    }
+
+    .hero:before {
+      content: "";
+      position: absolute;
+      width: 520px;
+      height: 520px;
+      border: 1px solid rgba(214,255,85,.13);
+      border-radius: 50%;
+      right: -130px;
+      top: -150px;
+      box-shadow:
+        0 0 0 55px rgba(214,255,85,.025),
+        0 0 0 110px rgba(214,255,85,.02);
     }
 
     .hero-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 55px;
+      grid-template-columns: 1.15fr .85fr;
       align-items: center;
+      gap: 65px;
+      position: relative;
+      z-index: 1;
     }
 
-    .hero-content {
-      max-width: 570px;
+    .eyebrow {
+      color: var(--lime);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
     }
 
-    .hero-content h1 {
-      font-size: clamp(38px, 5.5vw, 59px);
-      line-height: 1.08;
-      letter-spacing: -2.5px;
-      margin-bottom: 22px;
+    .hero h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(44px, 6vw, 72px);
+      line-height: 1.04;
+      letter-spacing: -3px;
+      max-width: 700px;
+      margin-bottom: 24px;
     }
 
-    .hero-content h1 span {
-      color: var(--gold);
-    }
+    .hero h1 span { color: var(--lime); }
 
-    .hero-content p {
-      color: var(--muted);
-      font-size: 15px;
-      max-width: 500px;
-      margin-bottom: 27px;
+    .hero-copy {
+      max-width: 530px;
+      font-size: 16px;
+      color: #C4CEDA;
+      margin-bottom: 32px;
     }
 
     .hero-buttons {
@@ -261,1283 +228,1133 @@
       gap: 12px;
     }
 
+    .hero .btn-outline {
+      background: transparent;
+      border-color: rgba(255,255,255,.35);
+      color: white;
+    }
+
     .hero-note {
+      margin-top: 28px;
+      font-size: 12px;
+      color: #A8B5C5;
+    }
+
+    .hero-panel {
+      background: rgba(255,255,255,.07);
+      border: 1px solid rgba(255,255,255,.13);
+      padding: 25px;
+      border-radius: 22px;
+      backdrop-filter: blur(10px);
+    }
+
+    .panel-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+
+    .panel-heading strong {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 16px;
+    }
+
+    .live-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      background: var(--lime);
+      border-radius: 50%;
+      margin-right: 6px;
+    }
+
+    .panel-item {
       display: flex;
       align-items: center;
-      gap: 10px;
-      margin-top: 28px;
-      color: var(--muted);
-      font-size: 11px;
-    }
-
-    .hero-note strong {
-      color: var(--navy);
-    }
-
-    .hero-visual {
-      position: relative;
-    }
-
-    .hero-image {
-      width: 100%;
-      height: 460px;
-      object-fit: cover;
-      border-radius: 18px;
-      display: block;
-      box-shadow: 0 25px 60px rgba(20,36,59,.13);
-    }
-
-    .hero-card {
-      position: absolute;
-      left: -25px;
-      bottom: 25px;
-      background: white;
-      padding: 20px 22px;
+      gap: 14px;
+      background: rgba(255,255,255,.07);
+      padding: 15px;
       border-radius: 12px;
-      box-shadow: 0 15px 45px rgba(20,36,59,.13);
-      max-width: 220px;
+      margin-bottom: 10px;
     }
 
-    .hero-card small {
-      display: block;
-      color: var(--gold);
-      font-weight: 800;
-      font-size: 10px;
-      letter-spacing: 1.5px;
-      margin-bottom: 5px;
-    }
-
-    .hero-card strong {
-      color: var(--navy);
-      font-family: 'Manrope', sans-serif;
-      font-size: 18px;
-    }
-
-    .hero-card p {
-      color: var(--muted);
-      font-size: 11px;
-      margin-top: 4px;
-    }
-
-    /* TRUST STRIP */
-
-    .trust-strip {
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-      background: white;
-      padding: 23px 0;
-    }
-
-    .trust-grid {
+    .panel-icon {
+      width: 43px;
+      height: 43px;
+      flex-shrink: 0;
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
+      place-items: center;
+      background: rgba(214,255,85,.14);
+      color: var(--lime);
+      border-radius: 12px;
+      font-size: 20px;
+    }
+
+    .panel-item strong {
+      display: block;
+      font-size: 13px;
+    }
+
+    .panel-item small {
+      color: #AEBBCB;
+      font-size: 11px;
+    }
+
+    .panel-arrow {
+      margin-left: auto;
+      color: var(--lime);
+      font-size: 19px;
+    }
+
+    .panel-bottom {
+      padding-top: 15px;
+      font-size: 11px;
+      color: #AEBBCB;
       text-align: center;
     }
 
-    .trust-item strong {
-      display: block;
+    /* INTRO STRIP */
+
+    .intro-strip {
+      padding: 24px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .intro-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .intro-inner strong {
+      font-family: 'Space Grotesk', sans-serif;
       color: var(--navy);
-      font-size: 13px;
-      margin-bottom: 3px;
+      font-size: 14px;
     }
 
-    .trust-item span {
+    .intro-inner span {
       color: var(--muted);
+      font-size: 12px;
+    }
+
+    /* GENERAL SECTIONS */
+
+    section { padding: 85px 0; }
+
+    .section-heading {
+      max-width: 680px;
+      margin-bottom: 38px;
+    }
+
+    .section-label {
+      color: #769B12;
       font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
     }
 
-    /* SERVICES */
-
-    .services {
-      background: white;
+    .section-heading h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      color: var(--navy);
+      font-size: clamp(30px, 4vw, 43px);
+      line-height: 1.15;
+      letter-spacing: -1.5px;
+      margin-bottom: 14px;
     }
 
-    .service-grid {
+    .section-heading p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* CATEGORIES */
+
+    .category-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
+      gap: 16px;
     }
 
-    .service-card {
+    .category-card {
       border: 1px solid var(--border);
-      padding: 25px;
       border-radius: var(--radius);
+      padding: 25px;
       transition: .25s;
       background: white;
     }
 
-    .service-card:hover {
-      border-color: var(--gold);
-      transform: translateY(-4px);
-      box-shadow: 0 15px 35px rgba(20,36,59,.06);
+    .category-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow);
+      border-color: #C5E65A;
     }
 
-    .service-icon {
-      width: 45px;
-      height: 45px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border-radius: 10px;
-      background: var(--gold-light);
+    .category-icon {
+      width: 50px;
+      height: 50px;
+      display: grid;
+      place-items: center;
+      background: #F0F5E3;
+      color: #526E0D;
+      border-radius: 14px;
+      font-size: 23px;
+      margin-bottom: 19px;
+    }
+
+    .category-card h3 {
+      font-family: 'Space Grotesk', sans-serif;
       color: var(--navy);
-      font-size: 20px;
-      margin-bottom: 18px;
-    }
-
-    .service-card h3 {
-      font-size: 16px;
+      font-size: 17px;
       margin-bottom: 8px;
     }
 
-    .service-card p {
+    .category-card p {
       color: var(--muted);
       font-size: 12px;
       margin-bottom: 16px;
     }
 
+    .category-card a {
+      font-size: 12px;
+      color: #668B0A;
+      font-weight: 800;
+    }
+
+    /* MARKETPLACE */
+
+    .marketplace {
+      background: #F7F9FB;
+    }
+
+    .market-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 17px;
+    }
+
+    .product-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      overflow: hidden;
+      transition: .2s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+    }
+
+    .product-art {
+      height: 155px;
+      display: grid;
+      place-items: center;
+      background: #EAF0F7;
+      color: var(--navy);
+      font-size: 48px;
+      position: relative;
+    }
+
+    .product-art.lime { background: #EAF4D0; }
+    .product-art.blue { background: #E2EAF4; }
+    .product-art.grey { background: #EEF0F2; }
+    .product-art.gold { background: #F4EEDB; }
+
+    .product-tag {
+      position: absolute;
+      left: 12px;
+      top: 12px;
+      background: var(--lime);
+      color: var(--navy);
+      font-size: 9px;
+      padding: 5px 9px;
+      border-radius: 20px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+
+    .product-info { padding: 16px; }
+
+    .product-info small {
+      color: #8190A1;
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+
+    .product-info h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 14px;
+      color: var(--navy);
+      margin: 6px 0 12px;
+    }
+
+    .product-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .product-price {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+    .product-link {
+      font-size: 11px;
+      font-weight: 800;
+      color: #719600;
+    }
+
+    .market-note {
+      margin-top: 22px;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    /* BUSINESS SERVICES */
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .service-card {
+      padding: 26px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    .service-card h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      color: var(--navy);
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 18px;
+    }
+
     .service-card a {
-      color: var(--gold);
+      color: #6D920E;
       font-size: 12px;
       font-weight: 800;
     }
 
     /* CONSULTATION */
 
-    .consultation-section {
+    .consultation {
       background: var(--navy);
       color: white;
+      padding: 70px 0;
     }
 
     .consultation-grid {
       display: grid;
-      grid-template-columns: 1.15fr .85fr;
-      align-items: center;
-      gap: 50px;
-    }
-
-    .consultation-section h2 {
-      color: white;
-      font-size: clamp(30px, 4vw, 43px);
-      line-height: 1.2;
-      margin-bottom: 17px;
-    }
-
-    .consultation-section .eyebrow {
-      color: #e1b963;
-    }
-
-    .consultation-section p {
-      color: #c7d0dd;
-      font-size: 14px;
-      margin-bottom: 22px;
-    }
-
-    .consultation-list {
-      list-style: none;
-      margin-bottom: 25px;
-    }
-
-    .consultation-list li {
-      color: #e3e9f0;
-      font-size: 13px;
-      margin: 10px 0;
-    }
-
-    .consultation-list li::before {
-      content: "✓";
-      color: #e1b963;
-      font-weight: 800;
-      margin-right: 10px;
-    }
-
-    .price-card {
-      background: white;
-      color: var(--navy);
-      border-radius: 16px;
-      padding: 30px;
-      box-shadow: 0 20px 50px rgba(0,0,0,.12);
-    }
-
-    .price-card .small-label {
-      color: var(--gold);
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-    }
-
-    .price-card h3 {
-      font-size: 21px;
-      margin: 10px 0;
-    }
-
-    .price {
-      font-family: 'Manrope', sans-serif;
-      font-size: 42px;
-      font-weight: 800;
-      color: var(--navy);
-      margin: 10px 0 4px;
-    }
-
-    .price-card .duration {
-      font-size: 11px;
-      color: var(--muted);
-      margin-bottom: 20px;
-    }
-
-    .price-card .btn {
-      width: 100%;
-    }
-
-    .price-card .fine-print {
-      color: var(--muted);
-      font-size: 10px;
-      text-align: center;
-      margin: 12px 0 0;
-    }
-
-    /* PACKAGES */
-
-    .packages {
-      background: var(--background);
-    }
-
-    .package-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-    }
-
-    .package-card {
-      background: white;
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 27px;
-      position: relative;
-    }
-
-    .package-card.featured {
-      border: 2px solid var(--gold);
-      box-shadow: 0 12px 35px rgba(201,155,69,.10);
-    }
-
-    .package-tag {
-      display: inline-block;
-      color: #8a652b;
-      background: var(--gold-light);
-      padding: 5px 9px;
-      border-radius: 5px;
-      font-size: 9px;
-      font-weight: 800;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      margin-bottom: 12px;
-    }
-
-    .package-card h3 {
-      font-size: 18px;
-      margin-bottom: 8px;
-    }
-
-    .package-card .description {
-      font-size: 12px;
-      color: var(--muted);
-      min-height: 58px;
-    }
-
-    .package-price {
-      font-family: 'Manrope', sans-serif;
-      font-size: 29px;
-      color: var(--navy);
-      font-weight: 800;
-      margin: 15px 0;
-    }
-
-    .package-price small {
-      font-family: 'DM Sans', sans-serif;
-      font-size: 10px;
-      color: var(--muted);
-      font-weight: 500;
-    }
-
-    .package-card ul {
-      list-style: none;
-      margin: 17px 0 23px;
-    }
-
-    .package-card li {
-      color: var(--muted);
-      font-size: 12px;
-      margin: 9px 0;
-    }
-
-    .package-card li::before {
-      content: "✓";
-      color: var(--green);
-      font-weight: 800;
-      margin-right: 8px;
-    }
-
-    .package-card .btn {
-      width: 100%;
-    }
-
-    /* STORE */
-
-    .store-section {
-      background: white;
-    }
-
-    .store-banner {
-      background: #f8f5ef;
-      border: 1px solid #eee4d2;
-      border-radius: 18px;
-      padding: 45px;
-      display: grid;
-      grid-template-columns: 1fr .8fr;
+      grid-template-columns: 1fr auto;
       gap: 35px;
       align-items: center;
     }
 
-    .store-banner h2 {
-      font-size: clamp(27px, 4vw, 38px);
-      line-height: 1.2;
-      margin-bottom: 13px;
-    }
+    .consultation .section-label { color: var(--lime); }
 
-    .store-banner p {
-      color: var(--muted);
-      font-size: 13px;
-      margin-bottom: 22px;
-    }
-
-    .store-image {
-      width: 100%;
-      height: 260px;
-      object-fit: cover;
-      border-radius: 12px;
-    }
-
-    .store-points {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 9px;
-      margin-bottom: 22px;
-    }
-
-    .store-points span {
-      background: white;
-      border: 1px solid #eadfc9;
-      border-radius: 20px;
-      padding: 7px 11px;
-      font-size: 10px;
-      font-weight: 700;
-      color: var(--navy);
-    }
-
-    /* PROCESS */
-
-    .process {
-      background: var(--background);
-    }
-
-    .process-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 18px;
-    }
-
-    .process-card {
-      padding: 20px;
-      background: white;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-    }
-
-    .process-number {
-      width: 33px;
-      height: 33px;
-      background: var(--gold-light);
-      color: var(--navy);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: 'Manrope', sans-serif;
-      font-weight: 800;
-      font-size: 13px;
-      border-radius: 50%;
+    .consultation h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(30px, 4vw, 42px);
+      line-height: 1.15;
+      letter-spacing: -1px;
       margin-bottom: 15px;
     }
 
-    .process-card h3 {
+    .consultation p {
+      color: #C0CBD8;
+      max-width: 650px;
       font-size: 14px;
-      margin-bottom: 7px;
     }
 
-    .process-card p {
+    .consult-price {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 35px;
+      color: var(--lime);
+      font-weight: 700;
+      margin: 15px 0;
+    }
+
+    .consult-price small {
+      font-family: 'DM Sans', sans-serif;
+      color: #B8C3D0;
       font-size: 11px;
-      color: var(--muted);
+      font-weight: 500;
     }
 
-    /* AUDIENCE */
+    /* HOW IT WORKS */
 
-    .audience-grid {
+    .steps-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 15px;
+      gap: 22px;
     }
 
-    .audience-card {
-      padding: 22px 18px;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      text-align: center;
+    .step-number {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 34px;
+      font-weight: 700;
+      color: #A8D62D;
+      margin-bottom: 12px;
     }
 
-    .audience-card h3 {
-      font-size: 14px;
-      margin-bottom: 7px;
+    .step h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 16px;
+      color: var(--navy);
+      margin-bottom: 8px;
     }
 
-    .audience-card p {
+    .step p {
       color: var(--muted);
-      font-size: 11px;
+      font-size: 12px;
     }
 
-    /* CTA */
+    /* SELLER SECTION */
+
+    .seller-section { background: #F5F7F9; }
+
+    .seller-box {
+      background: var(--lime);
+      border-radius: 22px;
+      padding: 55px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .seller-box h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(30px, 4vw, 43px);
+      line-height: 1.12;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .seller-box p {
+      max-width: 600px;
+      color: #42521B;
+      font-size: 14px;
+    }
+
+    .seller-box .btn {
+      background: var(--navy);
+      color: white;
+      white-space: nowrap;
+    }
+
+    /* FINAL CTA */
 
     .final-cta {
-      background: var(--gold-light);
-      padding: 65px 0;
       text-align: center;
+      padding: 85px 0;
     }
 
     .final-cta h2 {
-      font-size: clamp(28px, 4vw, 39px);
-      margin-bottom: 12px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(31px, 4vw, 45px);
+      color: var(--navy);
+      letter-spacing: -1px;
+      margin-bottom: 15px;
     }
 
     .final-cta p {
       color: var(--muted);
-      max-width: 550px;
-      margin: 0 auto 23px;
-      font-size: 13px;
+      max-width: 560px;
+      margin: 0 auto 25px;
+      font-size: 14px;
     }
 
     /* FOOTER */
 
     footer {
-      background: var(--navy-dark);
-      color: #c6cfdb;
-      padding: 55px 0 20px;
+      background: #0B1727;
+      color: white;
+      padding: 60px 0 25px;
     }
 
     .footer-grid {
       display: grid;
       grid-template-columns: 1.5fr 1fr 1fr 1fr;
-      gap: 30px;
-      margin-bottom: 35px;
+      gap: 35px;
+      margin-bottom: 45px;
     }
 
-    .footer-brand {
-      color: white;
-      font-family: 'Manrope', sans-serif;
-      font-size: 17px;
-      font-weight: 800;
-      margin-bottom: 10px;
-    }
+    .footer-brand .logo { color: white; }
 
-    .footer-brand span {
-      display: block;
-      color: var(--gold);
-      font-size: 9px;
-      letter-spacing: 1.5px;
-    }
+    .footer-brand .logo small { color: #AAB7C6; }
 
-    .footer-about {
-      font-size: 11px;
-      max-width: 250px;
-      color: #aab6c5;
-      margin-top: 14px;
+    .footer-brand p {
+      max-width: 300px;
+      color: #AAB7C6;
+      font-size: 12px;
+      margin-top: 20px;
     }
 
     .footer-col h4 {
-      color: white;
       font-size: 12px;
-      margin-bottom: 14px;
+      letter-spacing: 1px;
+      margin-bottom: 17px;
+      color: var(--lime);
+      text-transform: uppercase;
     }
 
     .footer-col a {
       display: block;
-      color: #aab6c5;
-      font-size: 11px;
-      margin: 9px 0;
+      font-size: 12px;
+      color: #B5C0CD;
+      margin-bottom: 11px;
     }
 
-    .footer-col a:hover {
-      color: var(--gold);
-    }
+    .footer-col a:hover { color: var(--lime); }
 
     .footer-bottom {
       border-top: 1px solid rgba(255,255,255,.12);
-      padding-top: 18px;
+      padding-top: 22px;
       display: flex;
       justify-content: space-between;
-      gap: 15px;
-      font-size: 10px;
-      color: #9ba8b8;
+      flex-wrap: wrap;
+      gap: 12px;
+      color: #8290A1;
+      font-size: 11px;
     }
 
-    /* WHATSAPP */
+    .footer-bottom a { margin-left: 15px; }
 
-    .whatsapp-float {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      z-index: 99;
-      background: #188b58;
-      color: white;
-      width: 53px;
-      height: 53px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 24px;
-      box-shadow: 0 7px 25px rgba(0,0,0,.18);
-      transition: .2s;
-    }
-
-    .whatsapp-float:hover {
-      transform: scale(1.08);
-    }
-
-    /* MOBILE */
-
-    @media(max-width: 950px) {
-      .nav-links {
-        gap: 14px;
-      }
-
-      .nav-links a {
-        font-size: 11px;
-      }
-
-      .hero-grid {
-        gap: 30px;
-      }
-
-      .hero-image {
-        height: 390px;
-      }
-
-      .footer-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-
-    @media(max-width: 760px) {
-      .menu-toggle {
-        display: block;
-      }
-
-      .nav {
-        min-height: 70px;
-      }
-
+    @media (max-width: 900px) {
       .nav-links {
         display: none;
         position: absolute;
-        top: 70px;
+        top: 78px;
         left: 0;
         right: 0;
         background: white;
-        border-bottom: 1px solid var(--border);
-        padding: 18px 4%;
+        padding: 20px 5%;
         flex-direction: column;
-        align-items: stretch;
-        gap: 0;
-        box-shadow: 0 12px 20px rgba(20,36,59,.06);
+        align-items: flex-start;
+        border-bottom: 1px solid var(--border);
+        gap: 17px;
       }
 
-      .nav-links.active {
-        display: flex;
-      }
+      .nav-links.open { display: flex; }
 
-      .nav-links a {
-        padding: 12px 0;
-        font-size: 13px;
-      }
+      .menu-toggle { display: block; }
 
-      .nav-links .nav-cta {
-        text-align: center;
-        margin-top: 8px;
-      }
+      .nav-actions .btn { display: none; }
 
-      .hero {
-        padding: 55px 0;
-      }
-
-      .hero-grid,
-      .consultation-grid,
-      .store-banner {
+      .hero-grid {
         grid-template-columns: 1fr;
+        gap: 45px;
       }
 
-      .hero-content h1 {
-        font-size: 43px;
-      }
+      .hero-panel { max-width: 550px; }
 
-      .hero-image {
-        height: 340px;
-      }
+      .product-grid { grid-template-columns: repeat(2, 1fr); }
 
-      .hero-card {
-        left: 12px;
-      }
+      .category-grid,
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
 
-      .service-grid,
-      .package-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
+      .steps-grid { grid-template-columns: repeat(2, 1fr); }
 
-      .process-grid,
-      .audience-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .store-banner {
-        padding: 28px;
-      }
-
-      .store-image {
-        height: 220px;
-      }
-
-      .section {
-        padding: 65px 0;
-      }
+      .footer-grid { grid-template-columns: repeat(2, 1fr); }
     }
 
-    @media(max-width: 520px) {
-      .service-grid,
-      .package-grid {
+    @media (max-width: 600px) {
+      .navbar { min-height: 70px; }
+
+      .logo { font-size: 24px; }
+
+      .nav-links { top: 70px; }
+
+      .hero { padding: 75px 0 65px; }
+
+      .hero h1 {
+        font-size: 46px;
+        letter-spacing: -2px;
+      }
+
+      .hero-copy { font-size: 14px; }
+
+      .hero-buttons .btn { width: 100%; }
+
+      section { padding: 65px 0; }
+
+      .category-grid,
+      .services-grid,
+      .product-grid,
+      .steps-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 11px;
+      }
+
+      .category-card { padding: 17px; }
+
+      .category-card h3 { font-size: 14px; }
+
+      .category-card p { font-size: 11px; }
+
+      .product-art { height: 115px; font-size: 37px; }
+
+      .product-info { padding: 12px; }
+
+      .product-info h3 { font-size: 12px; }
+
+      .product-price { font-size: 12px; }
+
+      .product-link { font-size: 10px; }
+
+      .consultation-grid {
         grid-template-columns: 1fr;
       }
 
-      .trust-grid {
+      .seller-box {
+        padding: 30px 23px;
         grid-template-columns: 1fr;
-        gap: 15px;
       }
 
-      .hero-content h1 {
-        font-size: 39px;
-      }
+      .seller-box .btn { width: 100%; }
 
-      .hero-buttons .btn {
-        width: 100%;
-      }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 25px; }
 
-      .process-grid,
-      .audience-grid {
-        grid-template-columns: 1fr 1fr;
-      }
+      .footer-brand { grid-column: 1 / -1; }
 
-      .process-card {
-        padding: 15px;
-      }
-
-      .footer-grid {
-        grid-template-columns: 1fr 1fr;
-        gap: 25px 15px;
-      }
-
-      .footer-bottom {
-        flex-direction: column;
-      }
-
-      .price-card {
-        padding: 23px;
-      }
+      .intro-inner { align-items: flex-start; flex-direction: column; }
     }
   </style>
 </head>
 
 <body>
 
-<!-- HEADER -->
-
-<header>
-  <div class="container nav">
-
-    <a href="index.html" class="logo">
-      STUDENT STARTUP STUDIO
-      <span>BUILD. UPGRADE. CONVERT. GROW.</span>
-    </a>
-
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
-      ☰
-    </button>
-
-    <nav class="nav-links" id="navLinks">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="services.html">Services</a>
-      <a href="startup-packages.html">Packages</a>
-      <a href="store.html">Digital Store</a>
-      <a href="projects.html">Projects</a>
-      <a href="contact.html">Contact</a>
-      <a href="book-consultation.html" class="nav-cta">Book a Consultation</a>
-    </nav>
-
+  <div class="announcement">
+    BUSINESS MOVES HERE. &nbsp; | &nbsp; DISCOVER. BUILD. BUY. SELL. GROW.
   </div>
-</header>
 
+  <header>
+    <div class="container navbar">
 
-<!-- HERO -->
-
-<section class="hero">
-  <div class="container hero-grid">
-
-    <div class="hero-content">
-
-      <span class="eyebrow">Your ideas deserve a business behind them</span>
-
-      <h1>
-        From business idea to <span>real growth.</span>
-      </h1>
-
-      <p>
-        We help entrepreneurs, students, startups and small businesses turn ideas into structured businesses, build professional digital platforms and attract customers.
-      </p>
-
-      <div class="hero-buttons">
-        <a href="book-consultation.html" class="btn btn-primary">
-          Start With a Consultation →
-        </a>
-
-        <a href="services.html" class="btn btn-outline">
-          Explore Our Services
-        </a>
-      </div>
-
-      <div class="hero-note">
-        <strong>Practical thinking.</strong>
-        <span>Professional execution. Business-focused solutions.</span>
-      </div>
-
-    </div>
-
-    <div class="hero-visual">
-
-      <img
-        class="hero-image"
-        src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=85"
-        alt="Entrepreneurs working together on a business project"
-      >
-
-      <div class="hero-card">
-        <small>START BUILDING</small>
-        <strong>Your next chapter.</strong>
-        <p>Strategy, digital presence and growth support in one place.</p>
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-
-<!-- TRUST STRIP -->
-
-<section class="trust-strip">
-  <div class="container trust-grid">
-
-    <div class="trust-item">
-      <strong>Business Strategy</strong>
-      <span>Turn ideas into actionable plans.</span>
-    </div>
-
-    <div class="trust-item">
-      <strong>Digital Development</strong>
-      <span>Build a professional online presence.</span>
-    </div>
-
-    <div class="trust-item">
-      <strong>Growth Support</strong>
-      <span>Position your business for customers.</span>
-    </div>
-
-  </div>
-</section>
-
-
-<!-- SERVICES -->
-
-<section class="section services" id="services">
-  <div class="container">
-
-    <div class="section-heading">
-      <span class="eyebrow">What we do</span>
-      <h2>Everything you need to build and grow your business.</h2>
-      <p>
-        Whether you are starting from scratch or improving an existing business, we help you move from ideas and uncertainty to practical execution.
-      </p>
-    </div>
-
-    <div class="service-grid">
-
-      <div class="service-card">
-        <div class="service-icon">◈</div>
-        <h3>Business Strategy</h3>
-        <p>Clarify your business idea, identify your customers, structure your revenue model and build a practical action plan.</p>
-        <a href="services.html">Explore service →</a>
-      </div>
-
-      <div class="service-card">
-        <div class="service-icon">⌘</div>
-        <h3>Website Development</h3>
-        <p>Professional websites and landing pages that explain your offer and help turn visitors into enquiries.</p>
-        <a href="services.html">Explore service →</a>
-      </div>
-
-      <div class="service-card">
-        <div class="service-icon">✦</div>
-        <h3>Brand Identity</h3>
-        <p>Build a recognisable business identity with logo design, visual direction and brand consistency.</p>
-        <a href="services.html">Explore service →</a>
-      </div>
-
-      <div class="service-card">
-        <div class="service-icon">▣</div>
-        <h3>Digital Business Setup</h3>
-        <p>Get your business online with essential digital profiles, contact channels and customer-facing tools.</p>
-        <a href="services.html">Explore service →</a>
-      </div>
-
-      <div class="service-card">
-        <div class="service-icon">↗</div>
-        <h3>Marketing & Growth</h3>
-        <p>Develop a clearer marketing direction, customer acquisition approach and practical growth activities.</p>
-        <a href="services.html">Explore service →</a>
-      </div>
-
-      <div class="service-card">
-        <div class="service-icon">◎</div>
-        <h3>Startup Launch Support</h3>
-        <p>Get structured guidance from idea development to positioning, launch planning and digital execution.</p>
-        <a href="startup-packages.html">Explore packages →</a>
-      </div>
-
-    </div>
-
-    <div style="text-align:center;margin-top:35px;">
-      <a href="services.html" class="btn btn-outline">View All Services →</a>
-    </div>
-
-  </div>
-</section>
-
-
-<!-- CONSULTATION -->
-
-<section class="section consultation-section">
-  <div class="container consultation-grid">
-
-    <div>
-      <span class="eyebrow">Start with clarity</span>
-
-      <h2>Have an idea but don't know what to do next?</h2>
-
-      <p>
-        Get focused business guidance before spending money on the wrong things. Bring your idea, challenge or business goal. We will work through practical next steps together.
-      </p>
-
-      <ul class="consultation-list">
-        <li>30-minute business consultation.</li>
-        <li>Discuss your idea, challenge or opportunity.</li>
-        <li>Identify practical next steps.</li>
-        <li>Receive up to 7 days of limited WhatsApp follow-up after your consultation.</li>
-      </ul>
-
-      <a href="book-consultation.html" class="btn btn-gold">
-        Book Your Session →
-      </a>
-    </div>
-
-    <div class="price-card">
-
-      <span class="small-label">Startup Clarity Session</span>
-
-      <h3>One conversation can give you direction.</h3>
-
-      <div class="price">R699</div>
-
-      <p class="duration">30-minute online consultation</p>
-
-      <a href="book-consultation.html" class="btn btn-primary">
-        Book & Continue to Payment
+      <a href="index.html" class="logo">
+        MARKORA<span>.</span>
+        <small>BUSINESS COMMERCE</small>
       </a>
 
-      <p class="fine-print">
-        Booking is subject to payment confirmation and availability.
-      </p>
-
-    </div>
-
-  </div>
-</section>
-
-
-<!-- PACKAGES -->
-
-<section class="section packages" id="packages">
-  <div class="container">
-
-    <div class="section-heading">
-      <span class="eyebrow">Business launch packages</span>
-      <h2>Choose the support your business needs.</h2>
-      <p>
-        Clear packages for people who want to start, structure or professionally launch their businesses.
-      </p>
-    </div>
-
-    <div class="package-grid">
-
-      <div class="package-card">
-
-        <span class="package-tag">Start here</span>
-
-        <h3>Startup Clarity</h3>
-
-        <p class="description">
-          For founders who need a stronger business direction and a practical plan.
-        </p>
-
-        <div class="package-price">R2,999</div>
-
-        <ul>
-          <li>Business idea assessment</li>
-          <li>Business model guidance</li>
-          <li>Target customer definition</li>
-          <li>Revenue and pricing direction</li>
-          <li>Practical action plan</li>
-        </ul>
-
-        <a href="startup-packages.html" class="btn btn-outline">View Package</a>
-
-      </div>
-
-
-      <div class="package-card featured">
-
-        <span class="package-tag">Build your foundation</span>
-
-        <h3>Launch Blueprint</h3>
-
-        <p class="description">
-          For entrepreneurs who want a structured business and launch roadmap.
-        </p>
-
-        <div class="package-price">R9,899</div>
-
-        <ul>
-          <li>Business model development</li>
-          <li>Brand positioning direction</li>
-          <li>Customer profile</li>
-          <li>Competitor overview</li>
-          <li>Revenue and pricing structure</li>
-          <li>Launch roadmap</li>
-        </ul>
-
-        <a href="startup-packages.html" class="btn btn-primary">View Package</a>
-
-      </div>
-
-
-      <div class="package-card">
-
-        <span class="package-tag">Complete launch</span>
-
-        <h3>Business Launch</h3>
-
-        <p class="description">
-          For founders who want professional strategy, branding and digital execution.
-        </p>
-
-        <div class="package-price">R24,999</div>
-
-        <ul>
-          <li>Business strategy</li>
-          <li>Brand identity direction</li>
-          <li>Logo and visual direction</li>
-          <li>Professional website</li>
-          <li>Contact integration</li>
-          <li>Digital launch guidance</li>
-        </ul>
-
-        <a href="startup-packages.html" class="btn btn-outline">View Package</a>
-
-      </div>
-
-    </div>
-
-    <div style="text-align:center;margin-top:30px;">
-      <a href="startup-packages.html" class="btn btn-outline">
-        Compare All Packages →
-      </a>
-    </div>
-
-  </div>
-</section>
-
-
-<!-- DIGITAL STORE -->
-
-<section class="section store-section">
-  <div class="container">
-
-    <div class="store-banner">
-
-      <div>
-        <span class="eyebrow">Student Startup Studio Store</span>
-
-        <h2>Practical business tools. Ready when you are.</h2>
-
-        <p>
-          Access digital resources designed to help you plan your business, market your services, pitch opportunities and build with more confidence.
-        </p>
-
-        <div class="store-points">
-          <span>Business Templates</span>
-          <span>Marketing Kits</span>
-          <span>Startup Toolkits</span>
-          <span>Pitch Resources</span>
-        </div>
-
-        <a href="store.html" class="btn btn-primary">
-          Explore Digital Products →
-        </a>
-      </div>
-
-      <div>
-        <img
-          class="store-image"
-          src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1000&q=85"
-          alt="Business planning documents and laptop"
-        >
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-
-<!-- PROCESS -->
-
-<section class="section process">
-  <div class="container">
-
-    <div class="section-heading">
-      <span class="eyebrow">How we work</span>
-      <h2>A straightforward path from idea to execution.</h2>
-      <p>
-        We focus on understanding your business first, then recommending the right level of support.
-      </p>
-    </div>
-
-    <div class="process-grid">
-
-      <div class="process-card">
-        <div class="process-number">01</div>
-        <h3>Tell us your idea</h3>
-        <p>Share what you are building, where you are stuck and what you want to achieve.</p>
-      </div>
-
-      <div class="process-card">
-        <div class="process-number">02</div>
-        <h3>Get direction</h3>
-        <p>We identify the priorities and recommend an appropriate strategy or service.</p>
-      </div>
-
-      <div class="process-card">
-        <div class="process-number">03</div>
-        <h3>Build the foundation</h3>
-        <p>Work on your business model, brand, website and essential business tools.</p>
-      </div>
-
-      <div class="process-card">
-        <div class="process-number">04</div>
-        <h3>Move towards growth</h3>
-        <p>Put your business in front of customers and improve your execution over time.</p>
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-
-<!-- WHO WE HELP -->
-
-<section class="section">
-  <div class="container">
-
-    <div class="section-heading">
-      <span class="eyebrow">Who we help</span>
-      <h2>Built for people who are ready to build something.</h2>
-      <p>
-        You don't need to have everything figured out before taking your next step.
-      </p>
-    </div>
-
-    <div class="audience-grid">
-
-      <div class="audience-card">
-        <h3>Students</h3>
-        <p>Turn skills, ideas and side hustles into structured opportunities.</p>
-      </div>
-
-      <div class="audience-card">
-        <h3>First-time Founders</h3>
-        <p>Build a stronger foundation before launching your business.</p>
-      </div>
-
-      <div class="audience-card">
-        <h3>Startups</h3>
-        <p>Improve positioning, digital presence and business execution.</p>
-      </div>
-
-      <div class="audience-card">
-        <h3>Small Businesses</h3>
-        <p>Upgrade your brand, website and customer acquisition approach.</p>
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-
-<!-- FINAL CTA -->
-
-<section class="final-cta">
-  <div class="container">
-
-    <span class="eyebrow">Your next move starts here</span>
-
-    <h2>Stop sitting on the idea. Start building.</h2>
-
-    <p>
-      Whether you need business clarity, a professional website or practical digital resources, let's identify the right next step.
-    </p>
-
-    <a href="book-consultation.html" class="btn btn-primary">
-      Book Your R699 Consultation →
-    </a>
-
-    <a href="contact.html" class="btn btn-outline" style="margin-left:8px;">
-      Contact the Studio
-    </a>
-
-  </div>
-</section>
-
-
-<!-- FOOTER -->
-
-<footer>
-  <div class="container">
-
-    <div class="footer-grid">
-
-      <div>
-        <div class="footer-brand">
-          STUDENT STARTUP STUDIO
-          <span>BUILD. UPGRADE. CONVERT. GROW.</span>
-        </div>
-
-        <p class="footer-about">
-          Helping entrepreneurs, students, startups and small businesses turn ideas into structured businesses and practical growth opportunities.
-        </p>
-      </div>
-
-      <div class="footer-col">
-        <h4>Explore</h4>
+      <nav class="nav-links" id="navLinks">
         <a href="index.html">Home</a>
-        <a href="about.html">About Us</a>
-        <a href="services.html">Services</a>
-        <a href="projects.html">Projects</a>
-      </div>
+        <a href="store.html">Marketplace</a>
+        <a href="#categories">Categories</a>
+        <a href="services.html">Business Services</a>
+        <a href="startup-packages.html">Packages</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
 
-      <div class="footer-col">
-        <h4>Get Started</h4>
-        <a href="startup-packages.html">Startup Packages</a>
-        <a href="book-consultation.html">Book Consultation</a>
-        <a href="store.html">Digital Store</a>
-        <a href="resources.html">Resources</a>
-      </div>
-
-      <div class="footer-col">
-        <h4>Contact</h4>
-        <a href="https://wa.me/27721526683" target="_blank" rel="noopener">WhatsApp Us</a>
-        <a href="mailto:hello@studentstartupstudio.com">Email Us</a>
-        <a href="contact.html">Contact Page</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms & Conditions</a>
+      <div class="nav-actions">
+        <a href="store.html" class="btn btn-primary">Explore Marketplace</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
       </div>
 
     </div>
+  </header>
 
-    <div class="footer-bottom">
-      <span>© <span id="year"></span> Student Startup Studio. All rights reserved.</span>
-      <span>Business strategy. Digital development. Growth support.</span>
+  <!-- HERO -->
+
+  <section class="hero">
+    <div class="container hero-grid">
+
+      <div>
+        <div class="eyebrow">The marketplace for business</div>
+
+        <h1>
+          Business moves <span>here.</span>
+        </h1>
+
+        <p class="hero-copy">
+          Whether you're starting a business, growing a company or looking
+          for better ways to work, MARKORA connects you with the products,
+          services, expertise and opportunities to move forward.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="store.html" class="btn btn-primary">Explore Marketplace →</a>
+          <a href="seller-apply.html" class="btn btn-outline">Become a Seller</a>
+        </div>
+
+        <div class="hero-note">
+          A marketplace built for entrepreneurs, startups and businesses.
+        </div>
+      </div>
+
+      <div class="hero-panel">
+
+        <div class="panel-heading">
+          <strong>Explore MARKORA</strong>
+          <span style="font-size:10px;color:#D6FF55;">
+            <span class="live-dot"></span> BUSINESS COMMERCE
+          </span>
+        </div>
+
+        <a href="store.html" class="panel-item">
+          <div class="panel-icon">▣</div>
+          <div>
+            <strong>Business Products</strong>
+            <small>Tools, templates and resources</small>
+          </div>
+          <span class="panel-arrow">↗</span>
+        </a>
+
+        <a href="services.html" class="panel-item">
+          <div class="panel-icon">✦</div>
+          <div>
+            <strong>Professional Services</strong>
+            <small>Expertise to help you grow</small>
+          </div>
+          <span class="panel-arrow">↗</span>
+        </a>
+
+        <a href="startup-packages.html" class="panel-item">
+          <div class="panel-icon">◈</div>
+          <div>
+            <strong>Startup Solutions</strong>
+            <small>From idea to launch</small>
+          </div>
+          <span class="panel-arrow">↗</span>
+        </a>
+
+        <a href="seller-apply.html" class="panel-item">
+          <div class="panel-icon">＋</div>
+          <div>
+            <strong>Sell on MARKORA</strong>
+            <small>Bring your business products to market</small>
+          </div>
+          <span class="panel-arrow">↗</span>
+        </a>
+
+        <div class="panel-bottom">
+          One marketplace. More ways to move business forward.
+        </div>
+
+      </div>
     </div>
+  </section>
 
+  <div class="intro-strip">
+    <div class="container intro-inner">
+      <strong>Everything business. One marketplace.</strong>
+      <span>For entrepreneurs · Startups · Business owners · Sellers · Professionals</span>
+    </div>
   </div>
-</footer>
 
+  <!-- CATEGORIES -->
 
-<!-- WHATSAPP FLOATING BUTTON -->
+  <section id="categories">
+    <div class="container">
 
-<a
-  class="whatsapp-float"
-  href="https://wa.me/27721526683?text=Hello%20Student%20Startup%20Studio.%20I%20would%20like%20to%20enquire%20about%20your%20services."
-  target="_blank"
-  rel="noopener"
-  aria-label="Chat with Student Startup Studio on WhatsApp"
->
-  ☎
-</a>
+      <div class="section-heading">
+        <div class="section-label">Explore the marketplace</div>
+        <h2>Find what your business needs.</h2>
+        <p>
+          Discover business resources, professional solutions and practical
+          tools across the categories that help businesses operate and grow.
+        </p>
+      </div>
 
+      <div class="category-grid">
 
-<script>
-  // Mobile navigation
-  const menuToggle = document.getElementById("menuToggle");
-  const navLinks = document.getElementById("navLinks");
+        <div class="category-card">
+          <div class="category-icon">🚀</div>
+          <h3>Business & Startups</h3>
+          <p>Business plans, launch resources, startup kits and practical guides.</p>
+          <a href="store.html">Explore category →</a>
+        </div>
 
-  menuToggle.addEventListener("click", function() {
-    const isOpen = navLinks.classList.toggle("active");
+        <div class="category-card">
+          <div class="category-icon">✦</div>
+          <h3>Marketing & Branding</h3>
+          <p>Brand identity, marketing resources, design and promotional tools.</p>
+          <a href="store.html">Explore category →</a>
+        </div>
 
-    menuToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
-    menuToggle.textContent = isOpen ? "✕" : "☰";
-  });
+        <div class="category-card">
+          <div class="category-icon">▤</div>
+          <h3>Finance & Administration</h3>
+          <p>Business finance templates, invoices, bookkeeping and admin tools.</p>
+          <a href="store.html">Explore category →</a>
+        </div>
 
-  // Close mobile menu after clicking a link
-  navLinks.querySelectorAll("a").forEach(function(link) {
-    link.addEventListener("click", function() {
-      navLinks.classList.remove("active");
-      menuToggle.setAttribute("aria-expanded", "false");
-      menuToggle.textContent = "☰";
+        <div class="category-card">
+          <div class="category-icon">🛒</div>
+          <h3>Retail & E-commerce</h3>
+          <p>Resources for online stores, retail operations and product sellers.</p>
+          <a href="store.html">Explore category →</a>
+        </div>
+
+        <div class="category-card">
+          <div class="category-icon">⌘</div>
+          <h3>Technology & Software</h3>
+          <p>Digital tools, business software, productivity and technology solutions.</p>
+          <a href="store.html">Explore category →</a>
+        </div>
+
+        <div class="category-card">
+          <div class="category-icon">◎</div>
+          <h3>Services & Expertise</h3>
+          <p>Find professionals and services that help your business get things done.</p>
+          <a href="services.html">Explore services →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MARKETPLACE -->
+
+  <section class="marketplace">
+    <div class="container">
+
+      <div class="market-top">
+        <div class="section-heading">
+          <div class="section-label">The MARKORA marketplace</div>
+          <h2>Business essentials, all in one place.</h2>
+          <p>
+            Explore practical resources designed to help entrepreneurs
+            and businesses save time, make progress and work smarter.
+          </p>
+        </div>
+
+        <a href="store.html" class="btn btn-dark">Visit Marketplace →</a>
+      </div>
+
+      <div class="product-grid">
+
+        <div class="product-card">
+          <div class="product-art lime">
+            <span class="product-tag">Business</span>
+            📱
+          </div>
+          <div class="product-info">
+            <small>Marketing & Branding</small>
+            <h3>Social Media Business Kit</h3>
+            <div class="product-bottom">
+              <span class="product-price">R299</span>
+              <a href="store.html" class="product-link">View product →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-art blue">
+            <span class="product-tag">Finance</span>
+            📊
+          </div>
+          <div class="product-info">
+            <small>Finance & Admin</small>
+            <h3>Business Finance Toolkit</h3>
+            <div class="product-bottom">
+              <span class="product-price">R249</span>
+              <a href="store.html" class="product-link">View product →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-art gold">
+            <span class="product-tag">Startup</span>
+            📋
+          </div>
+          <div class="product-info">
+            <small>Business & Startups</small>
+            <h3>Business Plan & Launch Kit</h3>
+            <div class="product-bottom">
+              <span class="product-price">R399</span>
+              <a href="store.html" class="product-link">View product →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-art grey">
+            <span class="product-tag">Sales</span>
+            💬
+          </div>
+          <div class="product-info">
+            <small>Sales & CRM</small>
+            <h3>WhatsApp Business Sales Kit</h3>
+            <div class="product-bottom">
+              <span class="product-price">R199</span>
+              <a href="store.html" class="product-link">View product →</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="market-note">
+        Product examples and prices are illustrative. Check the live marketplace
+        for currently available products and confirmed pricing.
+      </p>
+
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+
+  <section>
+    <div class="container">
+
+      <div class="section-heading">
+        <div class="section-label">More than a marketplace</div>
+        <h2>Get the expertise to move your business forward.</h2>
+        <p>
+          Find practical business support, whether you are developing an idea,
+          preparing to launch or improving an existing business.
+        </p>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card">
+          <div class="category-icon">◈</div>
+          <h3>Business Strategy</h3>
+          <p>
+            Clarify your idea, understand your market and build a practical
+            roadmap for your business.
+          </p>
+          <a href="services.html">Explore services →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="category-icon">▣</div>
+          <h3>Websites & Digital Setup</h3>
+          <p>
+            Build your online presence with websites, business profiles
+            and digital tools.
+          </p>
+          <a href="services.html">Explore services →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="category-icon">✧</div>
+          <h3>Branding & Marketing</h3>
+          <p>
+            Develop a professional brand identity and create a stronger
+            foundation for customer acquisition.
+          </p>
+          <a href="services.html">Explore services →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONSULTATION -->
+
+  <section class="consultation">
+    <div class="container consultation-grid">
+
+      <div>
+        <div class="section-label">Start with clarity</div>
+        <h2>Your business idea deserves a real plan.</h2>
+        <p>
+          Book a focused business consultation to discuss your idea,
+          identify the next steps and get practical direction for moving
+          your business forward.
+        </p>
+
+        <div class="consult-price">
+          R699 <small>/ 30-minute consultation</small>
+        </div>
+
+        <a href="book.html" class="btn btn-primary">Book Your Consultation →</a>
+      </div>
+
+      <div style="font-size:100px;color:#D6FF55;text-align:center;">
+        ↗
+      </div>
+
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+
+  <section>
+    <div class="container">
+
+      <div class="section-heading">
+        <div class="section-label">Simple by design</div>
+        <h2>How MARKORA works.</h2>
+        <p>
+          A straightforward way to discover business solutions and connect
+          with products and services.
+        </p>
+      </div>
+
+      <div class="steps-grid">
+
+        <div class="step">
+          <div class="step-number">01</div>
+          <h3>Discover</h3>
+          <p>Explore products, business resources, professionals and services.</p>
+        </div>
+
+        <div class="step">
+          <div class="step-number">02</div>
+          <h3>Compare</h3>
+          <p>Review available solutions and choose what suits your needs.</p>
+        </div>
+
+        <div class="step">
+          <div class="step-number">03</div>
+          <h3>Connect</h3>
+          <p>Engage with the relevant seller or service provider.</p>
+        </div>
+
+        <div class="step">
+          <div class="step-number">04</div>
+          <h3>Grow</h3>
+          <p>Put the right tools and expertise to work in your business.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SELLER -->
+
+  <section class="seller-section">
+    <div class="container">
+
+      <div class="seller-box">
+        <div>
+          <div class="section-label" style="color:#536D0D;">For sellers and providers</div>
+          <h2>Have something businesses need?</h2>
+          <p>
+            Bring your business products, digital resources and professional
+            services to MARKORA. Apply to become a seller and reach customers
+            looking for business solutions.
+          </p>
+        </div>
+
+        <a href="seller-apply.html" class="btn">Become a Seller →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+
+  <section class="final-cta">
+    <div class="container">
+      <div class="section-label">Your next move starts here</div>
+      <h2>Let's move business forward.</h2>
+      <p>
+        Discover the resources, products and services that can help you
+        build, operate and grow.
+      </p>
+      <a href="store.html" class="btn btn-dark">Explore MARKORA →</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            MARKORA<span>.</span>
+            <small>BUSINESS COMMERCE</small>
+          </a>
+
+          <p>
+            A business commerce marketplace connecting entrepreneurs,
+            startups, businesses, sellers and service providers with
+            the solutions they need to move forward.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Marketplace</h4>
+          <a href="store.html">Explore Products</a>
+          <a href="#categories">Categories</a>
+          <a href="seller-apply.html">Become a Seller</a>
+          <a href="store.html">Business Resources</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Business Support</h4>
+          <a href="services.html">Our Services</a>
+          <a href="startup-packages.html">Startup Packages</a>
+          <a href="book.html">Book Consultation</a>
+          <a href="about.html">About MARKORA</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Get in Touch</h4>
+          <a href="contact.html">Contact Us</a>
+          <a href="mailto:hello@studentstartupstudio.com">Email Us</a>
+          <a href="https://wa.me/27721526683" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="contact.html">Partnerships</a>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> MARKORA Business Commerce. All rights reserved.</span>
+        <span>
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+        </span>
+      </div>
+
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", function () {
+      const isOpen = navLinks.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+      menuToggle.textContent = isOpen ? "✕" : "☰";
     });
-  });
 
-  // Automatically update copyright year
-  document.getElementById("year").textContent = new Date().getFullYear();
-</script>
+    navLinks.querySelectorAll("a").forEach(function(link) {
+      link.addEventListener("click", function() {
+        navLinks.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+      });
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 
 </body>
 </html>
