@@ -1,0 +1,959 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | Student Startup Studio</title>
+  <meta name="description" content="Secure checkout for Student Startup Studio digital products and business resources.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #14243b;
+      --navy-dark: #0d192b;
+      --gold: #c99b45;
+      --gold-light: #f7f0e3;
+      --text: #263449;
+      --muted: #718096;
+      --border: #e5e9ef;
+      --background: #f7f8fa;
+      --white: #ffffff;
+      --success: #18794e;
+      --danger: #b42318;
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      color: var(--text);
+      background: var(--background);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input {
+      font: inherit;
+    }
+
+    .container {
+      width: min(1120px, 92%);
+      margin: auto;
+    }
+
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      min-height: 78px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      font-family: 'Manrope', sans-serif;
+      color: var(--navy);
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -.6px;
+    }
+
+    .logo span {
+      display: block;
+      color: var(--gold);
+      font-size: 9px;
+      letter-spacing: 2px;
+      font-weight: 700;
+    }
+
+    .back-link {
+      color: var(--navy);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .back-link:hover {
+      color: var(--gold);
+    }
+
+    .page {
+      padding: 48px 0 75px;
+    }
+
+    .intro {
+      text-align: center;
+      margin-bottom: 34px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      color: var(--gold);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Manrope', sans-serif;
+      color: var(--navy);
+    }
+
+    h1 {
+      font-size: clamp(30px, 5vw, 43px);
+      line-height: 1.15;
+      margin-bottom: 12px;
+      letter-spacing: -1.5px;
+    }
+
+    .intro p {
+      color: var(--muted);
+      max-width: 550px;
+      margin: auto;
+      font-size: 14px;
+    }
+
+    .checkout-grid {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 25px;
+      align-items: start;
+    }
+
+    .panel {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: 0 8px 30px rgba(20,36,59,.035);
+    }
+
+    .panel-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 23px;
+    }
+
+    .panel-heading h2 {
+      font-size: 19px;
+    }
+
+    .step {
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 700;
+      background: #f1f3f6;
+      border-radius: 20px;
+      padding: 5px 10px;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    label {
+      display: block;
+      color: var(--navy);
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 7px;
+    }
+
+    input {
+      width: 100%;
+      padding: 13px 14px;
+      border: 1px solid #dce2e9;
+      border-radius: 9px;
+      outline: none;
+      color: var(--text);
+      background: white;
+      font-size: 14px;
+      transition: .2s;
+    }
+
+    input:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(201,155,69,.12);
+    }
+
+    input::placeholder {
+      color: #a4adba;
+    }
+
+    .field-note {
+      color: var(--muted);
+      font-size: 11px;
+      margin-top: 6px;
+    }
+
+    .checkbox-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin: 20px 0;
+    }
+
+    .checkbox-row input {
+      width: 16px;
+      height: 16px;
+      margin-top: 4px;
+      flex-shrink: 0;
+      accent-color: var(--navy);
+    }
+
+    .checkbox-row label {
+      color: var(--muted);
+      font-weight: 400;
+      font-size: 12px;
+      margin: 0;
+    }
+
+    .checkbox-row a {
+      color: var(--navy);
+      font-weight: 700;
+      text-decoration: underline;
+    }
+
+    .order-list {
+      display: flex;
+      flex-direction: column;
+      gap: 17px;
+    }
+
+    .order-item {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .item-info {
+      min-width: 0;
+    }
+
+    .item-info h3 {
+      font-size: 13px;
+      margin-bottom: 3px;
+    }
+
+    .item-info p {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .item-price {
+      color: var(--navy);
+      font-size: 13px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .quantity {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 7px;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .quantity button {
+      width: 23px;
+      height: 23px;
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      background: white;
+      cursor: pointer;
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    .quantity button:hover {
+      border-color: var(--gold);
+    }
+
+    .remove-btn {
+      background: none;
+      border: 0;
+      color: var(--danger);
+      font-size: 11px;
+      cursor: pointer;
+      margin-left: 7px;
+    }
+
+    .summary-line {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 9px 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .summary-line strong {
+      color: var(--navy);
+    }
+
+    .total-line {
+      border-top: 1px solid var(--border);
+      margin-top: 10px;
+      padding-top: 17px;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+    .total-line strong {
+      font-family: 'Manrope', sans-serif;
+      font-size: 23px;
+    }
+
+    .currency-note {
+      color: var(--muted);
+      font-size: 10px;
+      margin-top: 5px;
+      text-align: right;
+    }
+
+    .pay-btn {
+      display: block;
+      width: 100%;
+      margin-top: 22px;
+      padding: 15px 20px;
+      border: none;
+      border-radius: 9px;
+      background: var(--navy);
+      color: white;
+      font-weight: 800;
+      cursor: pointer;
+      transition: .2s;
+    }
+
+    .pay-btn:hover {
+      background: var(--navy-dark);
+      transform: translateY(-1px);
+    }
+
+    .pay-btn:disabled {
+      opacity: .55;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .secure-note {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      color: var(--muted);
+      font-size: 11px;
+      margin-top: 13px;
+      text-align: center;
+    }
+
+    .secure-note span {
+      color: var(--success);
+      font-size: 15px;
+    }
+
+    .payment-info {
+      background: var(--gold-light);
+      border: 1px solid #efe2c8;
+      border-radius: 10px;
+      padding: 14px;
+      margin-top: 20px;
+    }
+
+    .payment-info strong {
+      display: block;
+      color: var(--navy);
+      font-size: 12px;
+      margin-bottom: 4px;
+    }
+
+    .payment-info p {
+      font-size: 11px;
+      color: #76613c;
+    }
+
+    .empty-cart {
+      text-align: center;
+      padding: 25px 5px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .empty-cart h3 {
+      font-size: 17px;
+      margin-bottom: 7px;
+    }
+
+    .empty-cart a {
+      display: inline-block;
+      margin-top: 15px;
+      background: var(--navy);
+      color: white;
+      padding: 10px 18px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .message {
+      display: none;
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin-bottom: 18px;
+      font-size: 12px;
+    }
+
+    .message.error {
+      display: block;
+      color: var(--danger);
+      background: #fff1f0;
+      border: 1px solid #fecdca;
+    }
+
+    .message.success {
+      display: block;
+      color: var(--success);
+      background: #ecfdf3;
+      border: 1px solid #abefc6;
+    }
+
+    .support {
+      text-align: center;
+      margin-top: 30px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .support a {
+      color: var(--navy);
+      font-weight: 800;
+    }
+
+    footer {
+      background: var(--navy);
+      color: #d9e0e9;
+      padding: 24px 0;
+      text-align: center;
+      font-size: 11px;
+    }
+
+    footer strong {
+      color: white;
+    }
+
+    @media (max-width: 800px) {
+      .checkout-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .order-panel {
+        order: -1;
+      }
+
+      .page {
+        padding-top: 35px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .panel {
+        padding: 20px;
+      }
+
+      .nav {
+        min-height: 68px;
+      }
+
+      .logo {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="index.html" class="logo">
+      STUDENT STARTUP STUDIO
+      <span>BUILD. UPGRADE. CONVERT. GROW.</span>
+    </a>
+    <a href="store.html" class="back-link">← Back to Store</a>
+  </div>
+</header>
+
+<main class="page">
+  <div class="container">
+
+    <div class="intro">
+      <span class="eyebrow">Secure Checkout</span>
+      <h1>Complete your order.</h1>
+      <p>You're one step away from getting practical tools to help you build, launch and grow your business.</p>
+    </div>
+
+    <div class="checkout-grid">
+
+      <!-- CUSTOMER DETAILS -->
+      <section class="panel">
+        <div class="panel-heading">
+          <h2>Customer details</h2>
+          <span class="step">STEP 1 OF 2</span>
+        </div>
+
+        <div id="formMessage" class="message"></div>
+
+        <form id="checkoutForm">
+
+          <div class="form-group">
+            <label for="fullName">Full name *</label>
+            <input
+              type="text"
+              id="fullName"
+              name="fullName"
+              placeholder="Enter your full name"
+              autocomplete="name"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email address *</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="you@example.com"
+              autocomplete="email"
+              required
+            >
+            <p class="field-note">Your order confirmation and digital product delivery details will be sent here.</p>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">WhatsApp / mobile number *</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="+27 72 000 0000"
+              autocomplete="tel"
+              required
+            >
+          </div>
+
+          <div class="checkbox-row">
+            <input type="checkbox" id="terms" required>
+            <label for="terms">
+              I agree to the
+              <a href="terms.html" target="_blank" rel="noopener">Terms & Conditions</a>
+              and understand that I am purchasing a digital product.
+            </label>
+          </div>
+
+          <div class="checkbox-row">
+            <input type="checkbox" id="marketing">
+            <label for="marketing">
+              I would like to receive useful business tips, product updates and offers from Student Startup Studio. (Optional)
+            </label>
+          </div>
+
+          <button type="submit" class="pay-btn" id="payButton">
+            Continue to Secure Payment →
+          </button>
+
+          <div class="secure-note">
+            <span>✓</span>
+            Secure payment will be handled through Paystack.
+          </div>
+
+          <div class="payment-info">
+            <strong>What happens after payment?</strong>
+            <p>Once your payment has been verified, your order can be confirmed and your digital product download details sent to your email address.</p>
+          </div>
+
+        </form>
+      </section>
+
+      <!-- ORDER SUMMARY -->
+      <aside class="panel order-panel">
+        <div class="panel-heading">
+          <h2>Your order</h2>
+          <span class="step" id="itemCount">0 ITEMS</span>
+        </div>
+
+        <div id="orderItems" class="order-list"></div>
+
+        <div id="emptyCart" class="empty-cart" style="display:none;">
+          <h3>Your cart is empty.</h3>
+          <p>Add a digital product before checking out.</p>
+          <a href="store.html">Explore the Store</a>
+        </div>
+
+        <div id="summary" style="display:none;">
+          <div style="margin-top:20px;">
+            <div class="summary-line">
+              <span>Subtotal</span>
+              <strong id="subtotal">R0.00</strong>
+            </div>
+
+            <div class="summary-line">
+              <span>Delivery</span>
+              <strong>Free</strong>
+            </div>
+
+            <div class="summary-line total-line">
+              <span>Total</span>
+              <strong id="total">R0.00</strong>
+            </div>
+
+            <p class="currency-note">All prices are in South African Rand (ZAR).</p>
+          </div>
+        </div>
+
+        <div class="payment-info">
+          <strong>Digital delivery</strong>
+          <p>Digital products are supplied electronically. No physical delivery or shipping fee is required.</p>
+        </div>
+
+      </aside>
+
+    </div>
+
+    <div class="support">
+      Need help with your order?
+      <a href="https://wa.me/27721526683" target="_blank" rel="noopener">Chat with us on WhatsApp</a>.
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <strong>STUDENT STARTUP STUDIO</strong><br>
+    BUILD. UPGRADE. CONVERT. GROW.<br><br>
+    © <span id="year"></span> Student Startup Studio. All rights reserved.
+  </div>
+</footer>
+
+<script>
+  /*
+    STUDENT STARTUP STUDIO CHECKOUT
+
+    IMPORTANT:
+    This page currently displays and validates the cart.
+    It does not yet create a Paystack payment.
+
+    The secure payment connection will be added through
+    a Supabase Edge Function. Never put your Paystack
+    secret key inside this file.
+  */
+
+  const STORE_URL = "store.html";
+
+  // Must match the product IDs and prices in store.html.
+  // The backend must independently validate these prices.
+  const PRODUCTS = {
+    launch: {
+      name: "Business Launch Starter Kit",
+      price: 399
+    },
+    student: {
+      name: "Student Side Hustle Toolkit",
+      price: 199
+    },
+    marketing: {
+      name: "30-Day Marketing Kit",
+      price: 299
+    },
+    businessplan: {
+      name: "Business Plan Template",
+      price: 199
+    },
+    pitch: {
+      name: "Pitch Deck & Proposal Kit",
+      price: 499
+    },
+    whatsapp: {
+      name: "WhatsApp Business Sales Kit",
+      price: 149
+    },
+    bundle: {
+      name: "Complete Business Launch Bundle",
+      price: 999
+    }
+  };
+
+  const CART_STORAGE_KEY = "sss_cart";
+
+  let cart = {};
+
+  const orderItems = document.getElementById("orderItems");
+  const emptyCart = document.getElementById("emptyCart");
+  const summary = document.getElementById("summary");
+  const itemCount = document.getElementById("itemCount");
+  const subtotalElement = document.getElementById("subtotal");
+  const totalElement = document.getElementById("total");
+  const payButton = document.getElementById("payButton");
+  const formMessage = document.getElementById("formMessage");
+
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  function formatMoney(amount) {
+    return new Intl.NumberFormat("en-ZA", {
+      style: "currency",
+      currency: "ZAR"
+    }).format(amount);
+  }
+
+  function loadCart() {
+    try {
+      const savedCart = localStorage.getItem(CART_STORAGE_KEY);
+      cart = savedCart ? JSON.parse(savedCart) : {};
+    } catch (error) {
+      cart = {};
+    }
+
+    // Remove unknown products and invalid quantities.
+    Object.keys(cart).forEach(id => {
+      const quantity = Number(cart[id]);
+
+      if (
+        !PRODUCTS[id] ||
+        !Number.isInteger(quantity) ||
+        quantity < 1 ||
+        quantity > 99
+      ) {
+        delete cart[id];
+      } else {
+        cart[id] = quantity;
+      }
+    });
+
+    renderCart();
+  }
+
+  function saveCart() {
+    localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(cart));
+  }
+
+  function getSubtotal() {
+    return Object.entries(cart).reduce((total, [id, quantity]) => {
+      return total + PRODUCTS[id].price * quantity;
+    }, 0);
+  }
+
+  function getQuantityTotal() {
+    return Object.values(cart).reduce((total, quantity) => {
+      return total + quantity;
+    }, 0);
+  }
+
+  function renderCart() {
+    orderItems.innerHTML = "";
+
+    const ids = Object.keys(cart);
+    const count = getQuantityTotal();
+    const subtotal = getSubtotal();
+
+    itemCount.textContent = count + (count === 1 ? " ITEM" : " ITEMS");
+
+    if (!ids.length) {
+      emptyCart.style.display = "block";
+      summary.style.display = "none";
+      orderItems.style.display = "none";
+      payButton.disabled = true;
+      payButton.textContent = "Your cart is empty";
+      return;
+    }
+
+    emptyCart.style.display = "none";
+    summary.style.display = "block";
+    orderItems.style.display = "flex";
+    payButton.disabled = false;
+    payButton.textContent = "Continue to Secure Payment →";
+
+    ids.forEach(id => {
+      const product = PRODUCTS[id];
+      const quantity = cart[id];
+
+      const item = document.createElement("div");
+      item.className = "order-item";
+
+      const info = document.createElement("div");
+      info.className = "item-info";
+
+      const title = document.createElement("h3");
+      title.textContent = product.name;
+
+      const description = document.createElement("p");
+      description.textContent = "Digital product";
+
+      const controls = document.createElement("div");
+      controls.className = "quantity";
+
+      const decrease = document.createElement("button");
+      decrease.type = "button";
+      decrease.textContent = "−";
+      decrease.setAttribute("aria-label", "Decrease quantity");
+
+      decrease.addEventListener("click", () => {
+        updateQuantity(id, quantity - 1);
+      });
+
+      const quantityText = document.createElement("span");
+      quantityText.textContent = "Qty: " + quantity;
+
+      const increase = document.createElement("button");
+      increase.type = "button";
+      increase.textContent = "+";
+      increase.setAttribute("aria-label", "Increase quantity");
+
+      increase.addEventListener("click", () => {
+        updateQuantity(id, quantity + 1);
+      });
+
+      const remove = document.createElement("button");
+      remove.type = "button";
+      remove.className = "remove-btn";
+      remove.textContent = "Remove";
+
+      remove.addEventListener("click", () => {
+        delete cart[id];
+        saveCart();
+        renderCart();
+      });
+
+      controls.append(decrease, quantityText, increase, remove);
+      info.append(title, description, controls);
+
+      const price = document.createElement("div");
+      price.className = "item-price";
+      price.textContent = formatMoney(product.price * quantity);
+
+      item.append(info, price);
+      orderItems.appendChild(item);
+    });
+
+    subtotalElement.textContent = formatMoney(subtotal);
+    totalElement.textContent = formatMoney(subtotal);
+  }
+
+  function updateQuantity(id, newQuantity) {
+    if (newQuantity < 1) {
+      delete cart[id];
+    } else if (newQuantity <= 99) {
+      cart[id] = newQuantity;
+    }
+
+    saveCart();
+    renderCart();
+  }
+
+  function showMessage(message, type) {
+    formMessage.textContent = message;
+    formMessage.className = "message " + type;
+    formMessage.scrollIntoView({
+      behavior: "smooth",
+      block: "nearest"
+    });
+  }
+
+  document.getElementById("checkoutForm").addEventListener("submit", async function(event) {
+    event.preventDefault();
+
+    if (!Object.keys(cart).length) {
+      showMessage("Your cart is empty. Please add a product first.", "error");
+      return;
+    }
+
+    const fullName = document.getElementById("fullName").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+    const termsAccepted = document.getElementById("terms").checked;
+    const marketingConsent = document.getElementById("marketing").checked;
+
+    if (!fullName || !email || !phone) {
+      showMessage("Please complete all required customer details.", "error");
+      return;
+    }
+
+    if (!termsAccepted) {
+      showMessage("Please accept the Terms & Conditions to continue.", "error");
+      return;
+    }
+
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      showMessage("Please enter a valid email address.", "error");
+      return;
+    }
+
+    if (phone.replace(/\D/g, "").length < 8) {
+      showMessage("Please enter a valid mobile or WhatsApp number.", "error");
+      return;
+    }
+
+    /*
+      PAYMENT CONNECTION TO BE ADDED HERE.
+
+      The intended next step is a POST request to a
+      Supabase Edge Function named start-store-payment.
+
+      That server-side function must:
+      1. Validate the submitted product IDs and quantities.
+      2. Calculate the correct price itself.
+      3. Create a pending order in Supabase.
+      4. Create a Paystack transaction using the secret key
+         stored securely in Supabase secrets.
+      5. Return the Paystack authorization URL.
+      6. The browser redirects the customer to that URL.
+
+      Do not trust the browser's calculated subtotal.
+      Do not expose the Paystack secret key here.
+    */
+
+    payButton.disabled = true;
+    payButton.textContent = "Payment connection not yet configured";
+
+    showMessage(
+      "Your checkout details are valid, but live Paystack payment has not yet been connected. Please contact us on WhatsApp to arrange your order.",
+      "error"
+    );
+
+    payButton.disabled = false;
+    payButton.textContent = "Continue to Secure Payment →";
+
+    // No payment is initiated by this demo page.
+    // No order should be marked as paid at this stage.
+  });
+
+  loadCart();
+</script>
+
+</body>
+</html>
