@@ -1,0 +1,1268 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+
+  <title>Startup Packages & Pricing | Student Startup Studio</title>
+
+  <meta name="description" content="Explore Student Startup Studio's business startup packages, business strategy, website development, branding and growth services. Find the right solution for your business.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #142b49;
+      --navy-dark: #0c2038;
+      --gold: #bd9553;
+      --gold-light: #f5eee2;
+      --white: #ffffff;
+      --background: #f8f9fb;
+      --text: #263445;
+      --muted: #687586;
+      --border: #e8ebef;
+      --green: #17875a;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.65;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1160px, 90%);
+      margin: auto;
+    }
+
+    header {
+      background: white;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .navbar {
+      min-height: 82px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      font-family: 'Manrope', sans-serif;
+      color: var(--navy);
+      font-size: 18px;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -.7px;
+    }
+
+    .logo span {
+      color: var(--gold);
+    }
+
+    .logo small {
+      display: block;
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      padding: 13px 21px;
+      border-radius: 5px;
+      background: var(--navy);
+      color: white;
+      font-weight: 700;
+      font-size: 13px;
+      border: 1px solid var(--navy);
+      transition: .2s ease;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: var(--navy-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: white;
+    }
+
+    .btn-gold:hover {
+      background: #a77e40;
+      border-color: #a77e40;
+    }
+
+    .btn-outline {
+      background: transparent;
+      border-color: #cbd2db;
+      color: var(--navy);
+    }
+
+    .btn-outline:hover {
+      background: var(--navy);
+      color: white;
+    }
+
+    /* HERO */
+
+    .hero {
+      padding: 85px 0 75px;
+      text-align: center;
+      background:
+        radial-gradient(circle at 50% 0%, #f5eee2, transparent 55%),
+        #ffffff;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 17px;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Manrope', sans-serif;
+      color: var(--navy);
+      line-height: 1.2;
+      letter-spacing: -1px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 5vw, 58px);
+      max-width: 800px;
+      margin: auto;
+    }
+
+    h1 span {
+      color: var(--gold);
+    }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 650px;
+      margin: 20px auto 28px;
+      font-size: 15px;
+    }
+
+    /* BREADCRUMB */
+
+    .breadcrumb {
+      padding: 17px 0;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .breadcrumb a {
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    /* GENERAL */
+
+    section {
+      padding: 75px 0;
+    }
+
+    .section-heading {
+      max-width: 680px;
+      margin-bottom: 38px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(30px, 4vw, 42px);
+      margin-bottom: 14px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* PACKAGES */
+
+    .packages-section {
+      background: var(--background);
+    }
+
+    .package-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    .package-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .package-card.featured {
+      border: 2px solid var(--gold);
+      box-shadow: 0 12px 35px rgba(20,43,73,.07);
+    }
+
+    .popular {
+      position: absolute;
+      top: -14px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--gold);
+      color: white;
+      padding: 5px 15px;
+      border-radius: 30px;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      white-space: nowrap;
+    }
+
+    .package-category {
+      color: var(--gold);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      margin-bottom: 14px;
+    }
+
+    .package-card h3 {
+      font-size: 22px;
+      margin-bottom: 12px;
+    }
+
+    .package-price {
+      font-family: 'Manrope', sans-serif;
+      font-size: 35px;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+
+    .price-caption {
+      color: var(--muted);
+      font-size: 11px;
+      margin-bottom: 18px;
+    }
+
+    .package-description {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 20px;
+      min-height: 65px;
+    }
+
+    .package-divider {
+      height: 1px;
+      background: var(--border);
+      margin-bottom: 17px;
+    }
+
+    .includes-title {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .package-list {
+      list-style: none;
+      flex: 1;
+      margin-bottom: 25px;
+    }
+
+    .package-list li {
+      color: var(--text);
+      font-size: 12px;
+      padding: 7px 0;
+      border-bottom: 1px solid #f0f1f3;
+    }
+
+    .package-list li::before {
+      content: "✓";
+      color: var(--green);
+      font-weight: 800;
+      margin-right: 9px;
+    }
+
+    .package-card .btn {
+      width: 100%;
+    }
+
+    /* WEBSITE SERVICES */
+
+    .website-section {
+      background: white;
+    }
+
+    .website-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .website-card {
+      padding: 25px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .website-card h3 {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .website-card .website-price {
+      font-family: 'Manrope', sans-serif;
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--navy);
+      margin: 10px 0;
+    }
+
+    .website-card p {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    /* CONSULTATION */
+
+    .consultation-section {
+      background: var(--background);
+    }
+
+    .consultation-box {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 40px;
+      align-items: center;
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 40px;
+    }
+
+    .consultation-box h2 {
+      font-size: 34px;
+      margin-bottom: 14px;
+    }
+
+    .consultation-box p {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 12px;
+    }
+
+    .consultation-price {
+      padding: 28px;
+      background: var(--gold-light);
+      border-radius: 8px;
+    }
+
+    .consultation-price small {
+      font-size: 11px;
+      color: var(--muted);
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .consultation-price strong {
+      display: block;
+      color: var(--navy);
+      font-family: 'Manrope', sans-serif;
+      font-size: 43px;
+      margin: 7px 0;
+    }
+
+    .consultation-price p {
+      color: var(--text);
+      font-size: 12px;
+      margin-bottom: 18px;
+    }
+
+    .consultation-price .btn {
+      width: 100%;
+    }
+
+    /* ADD-ONS */
+
+    .addons {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .addon {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      align-items: center;
+      padding: 20px;
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+    }
+
+    .addon h3 {
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+
+    .addon p {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .addon strong {
+      white-space: nowrap;
+      color: var(--navy);
+      font-size: 15px;
+    }
+
+    /* FAQ */
+
+    .faq-section {
+      background: var(--background);
+    }
+
+    .faq-list {
+      max-width: 850px;
+    }
+
+    details {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 19px 21px;
+      margin-bottom: 12px;
+    }
+
+    summary {
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    details p {
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 13px;
+    }
+
+    /* CTA */
+
+    .cta-section {
+      padding: 70px 0;
+    }
+
+    .cta-box {
+      background: var(--navy);
+      border-radius: 9px;
+      text-align: center;
+      padding: 60px 25px;
+    }
+
+    .cta-box h2 {
+      color: white;
+      font-size: clamp(29px, 4vw, 42px);
+      max-width: 720px;
+      margin: auto auto 15px;
+    }
+
+    .cta-box p {
+      color: rgba(255,255,255,.75);
+      font-size: 13px;
+      margin-bottom: 25px;
+    }
+
+    /* FOOTER */
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 40px 0 25px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr;
+      gap: 30px;
+      margin-bottom: 30px;
+    }
+
+    .footer-grid h3 {
+      font-size: 14px;
+      margin-bottom: 13px;
+    }
+
+    .footer-grid p,
+    .footer-grid a {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+      margin-bottom: 8px;
+    }
+
+    .footer-grid a:hover {
+      color: var(--gold);
+    }
+
+    .copyright {
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 100;
+      background: #17875a;
+      color: white;
+      border-radius: 30px;
+      padding: 13px 18px;
+      font-size: 12px;
+      font-weight: 800;
+      box-shadow: 0 5px 25px rgba(0,0,0,.15);
+    }
+
+    @media(max-width: 900px) {
+      .package-grid,
+      .website-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .consultation-box {
+        grid-template-columns: 1fr;
+      }
+
+      .package-description {
+        min-height: auto;
+      }
+    }
+
+    @media(max-width: 600px) {
+      .navbar {
+        min-height: 70px;
+      }
+
+      .logo {
+        font-size: 14px;
+      }
+
+      .nav-links a:not(.nav-cta) {
+        display: none;
+      }
+
+      .nav-cta {
+        padding: 10px 12px;
+        font-size: 11px;
+      }
+
+      .hero {
+        padding: 65px 0;
+      }
+
+      section {
+        padding: 55px 0;
+      }
+
+      .package-grid,
+      .website-grid,
+      .addons,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .consultation-box {
+        padding: 23px;
+      }
+
+      .addon {
+        align-items: flex-start;
+      }
+
+      .cta-box {
+        padding: 45px 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+
+  <header>
+    <div class="container">
+      <nav class="navbar">
+
+        <a href="index.html" class="logo">
+          STUDENT STARTUP <span>STUDIO</span>
+          <small>BUSINESS LAUNCH & GROWTH</small>
+        </a>
+
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="index.html#services">Services</a>
+          <a href="startup-packages.html">Packages</a>
+          <a href="index.html#how-it-works">How It Works</a>
+          <a href="book-consultation.html" class="btn nav-cta">
+            Book Consultation
+          </a>
+        </div>
+
+      </nav>
+    </div>
+  </header>
+
+  <!-- BREADCRUMB -->
+
+  <div class="container breadcrumb">
+    <a href="index.html">Home</a> / Startup Packages
+  </div>
+
+  <!-- HERO -->
+
+  <section class="hero">
+    <div class="container">
+
+      <div class="eyebrow">
+        Business solutions & pricing
+      </div>
+
+      <h1>
+        The right support to
+        <span>build your next chapter.</span>
+      </h1>
+
+      <p>
+        Whether you are starting with an idea, preparing to launch
+        or improving an existing business, choose a solution that
+        matches your goals and budget.
+      </p>
+
+      <a href="book-consultation.html" class="btn btn-gold">
+        Start With a R699 Consultation
+      </a>
+
+    </div>
+  </section>
+
+  <!-- MAIN PACKAGES -->
+
+  <section class="packages-section">
+    <div class="container">
+
+      <div class="section-heading">
+        <div class="eyebrow">Our startup packages</div>
+
+        <h2>Turn your ambition into a structured business.</h2>
+
+        <p>
+          Practical packages designed to help you understand,
+          plan and establish your business with greater confidence.
+        </p>
+      </div>
+
+      <div class="package-grid">
+
+        <!-- PACKAGE 1 -->
+
+        <div class="package-card">
+
+          <div class="package-category">
+            BUSINESS FOUNDATION
+          </div>
+
+          <h3>Startup Clarity</h3>
+
+          <div class="package-price">R2,999</div>
+
+          <div class="price-caption">
+            Once-off package
+          </div>
+
+          <p class="package-description">
+            For aspiring entrepreneurs who have an idea and need
+            professional direction before investing further.
+          </p>
+
+          <div class="package-divider"></div>
+
+          <div class="includes-title">What's included:</div>
+
+          <ul class="package-list">
+            <li>Business idea assessment</li>
+            <li>Business model guidance</li>
+            <li>Target market identification</li>
+            <li>Revenue and pricing direction</li>
+            <li>Competitor overview</li>
+            <li>Business opportunity assessment</li>
+            <li>Practical action plan</li>
+          </ul>
+
+          <a
+            href="https://wa.me/27721526683?text=Hello%20Student%20Startup%20Studio.%20I%20am%20interested%20in%20the%20Startup%20Clarity%20package."
+            class="btn btn-outline"
+            target="_blank"
+            rel="noopener"
+          >
+            Enquire About This Package
+          </a>
+
+        </div>
+
+        <!-- PACKAGE 2 -->
+
+        <div class="package-card featured">
+
+          <div class="popular">POPULAR CHOICE</div>
+
+          <div class="package-category">
+            BUSINESS DEVELOPMENT
+          </div>
+
+          <h3>Launch Blueprint</h3>
+
+          <div class="package-price">R9,899</div>
+
+          <div class="price-caption">
+            Once-off package
+          </div>
+
+          <p class="package-description">
+            For founders ready to move beyond an idea and develop
+            a structured plan for entering the market.
+          </p>
+
+          <div class="package-divider"></div>
+
+          <div class="includes-title">What's included:</div>
+
+          <ul class="package-list">
+            <li>Business model development</li>
+            <li>Brand positioning strategy</li>
+            <li>Customer profile development</li>
+            <li>Competitor analysis</li>
+            <li>Revenue model planning</li>
+            <li>Pricing strategy</li>
+            <li>Marketing direction</li>
+            <li>Business launch roadmap</li>
+          </ul>
+
+          <a
+            href="https://wa.me/27721526683?text=Hello%20Student%20Startup%20Studio.%20I%20am%20interested%20in%20the%20Launch%20Blueprint%20package."
+            class="btn btn-gold"
+            target="_blank"
+            rel="noopener"
+          >
+            Enquire About This Package
+          </a>
+
+        </div>
+
+        <!-- PACKAGE 3 -->
+
+        <div class="package-card">
+
+          <div class="package-category">
+            FULL BUSINESS LAUNCH
+          </div>
+
+          <h3>Business Launch</h3>
+
+          <div class="package-price">R24,999</div>
+
+          <div class="price-caption">
+            Once-off package
+          </div>
+
+          <p class="package-description">
+            For founders who want hands-on support to establish
+            a professional business and digital presence.
+          </p>
+
+          <div class="package-divider"></div>
+
+          <div class="includes-title">What's included:</div>
+
+          <ul class="package-list">
+            <li>Business strategy and planning</li>
+            <li>Brand identity development</li>
+            <li>Logo and visual direction</li>
+            <li>Professional business website</li>
+            <li>Website contact integration</li>
+            <li>Digital presence setup</li>
+            <li>Business launch guidance</li>
+            <li>Launch support</li>
+          </ul>
+
+          <a
+            href="https://wa.me/27721526683?text=Hello%20Student%20Startup%20Studio.%20I%20am%20interested%20in%20the%20Business%20Launch%20package."
+            class="btn btn-outline"
+            target="_blank"
+            rel="noopener"
+          >
+            Enquire About This Package
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- WEBSITE SERVICES -->
+
+  <section class="website-section">
+    <div class="container">
+
+      <div class="section-heading">
+        <div class="eyebrow">Digital services</div>
+
+        <h2>Need a professional website?</h2>
+
+        <p>
+          Establish your business online with a website that
+          communicates your value and makes it easier for customers
+          to contact you.
+        </p>
+      </div>
+
+      <div class="website-grid">
+
+        <div class="website-card">
+          <h3>Website Starter</h3>
+
+          <div class="website-price">From R3,500</div>
+
+          <p>
+            A professional one-page website for individuals,
+            new entrepreneurs and small businesses.
+          </p>
+
+          <a
+            href="https://wa.me/27721526683?text=Hello.%20I%20would%20like%20a%20quote%20for%20a%20Website%20Starter%20package."
+            class="btn btn-outline"
+            target="_blank"
+            rel="noopener"
+          >
+            Request a Quote
+          </a>
+        </div>
+
+        <div class="website-card">
+          <h3>Business Website</h3>
+
+          <div class="website-price">From R6,500</div>
+
+          <p>
+            A multi-page website with business information,
+            services, contact details and enquiry functionality.
+          </p>
+
+          <a
+            href="https://wa.me/27721526683?text=Hello.%20I%20would%20like%20a%20quote%20for%20a%20Business%20Website."
+            class="btn btn-outline"
+            target="_blank"
+            rel="noopener"
+          >
+            Request a Quote
+          </a>
+        </div>
+
+        <div class="website-card">
+          <h3>Advanced Website</h3>
+
+          <div class="website-price">From R12,999</div>
+
+          <p>
+            More advanced business websites with additional
+            functionality and tailored integrations.
+          </p>
+
+          <a
+            href="https://wa.me/27721526683?text=Hello.%20I%20would%20like%20a%20quote%20for%20an%20Advanced%20Website."
+            class="btn btn-outline"
+            target="_blank"
+            rel="noopener"
+          >
+            Request a Quote
+          </a>
+        </div>
+
+      </div>
+
+      <p style="font-size:11px;color:#687586;margin-top:20px;">
+        Final website pricing depends on page count, functionality,
+        integrations, content and project requirements.
+      </p>
+
+    </div>
+  </section>
+
+  <!-- CONSULTATION -->
+
+  <section class="consultation-section">
+    <div class="container">
+
+      <div class="consultation-box">
+
+        <div>
+          <div class="eyebrow">Not sure where to start?</div>
+
+          <h2>Let's discuss your business idea first.</h2>
+
+          <p>
+            You don't need to purchase a large package before
+            understanding what your business actually needs.
+          </p>
+
+          <p>
+            Book a Startup Clarity Session to discuss your idea,
+            current challenges and possible next steps.
+          </p>
+
+          <p>
+            If you decide to proceed with an eligible larger package
+            within seven days, the R699 consultation fee can be
+            credited towards that package, subject to confirmation
+            in your proposal.
+          </p>
+        </div>
+
+        <div class="consultation-price">
+
+          <small>STARTUP CLARITY SESSION</small>
+
+          <strong>R699</strong>
+
+          <p>
+            30-minute consultation call, practical guidance and
+            up to seven days of limited WhatsApp follow-up.
+          </p>
+
+          <a href="book-consultation.html" class="btn btn-gold">
+            Book Your Consultation
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ADDITIONAL SERVICES -->
+
+  <section>
+    <div class="container">
+
+      <div class="section-heading">
+        <div class="eyebrow">Additional services</div>
+
+        <h2>Additional ways we can support your business.</h2>
+
+        <p>
+          Need something specific? Explore these additional services
+          and contact us for a suitable proposal.
+        </p>
+      </div>
+
+      <div class="addons">
+
+        <div class="addon">
+          <div>
+            <h3>Logo Design & Brand Identity</h3>
+            <p>Visual identity and brand presentation.</p>
+          </div>
+          <strong>From R1,500</strong>
+        </div>
+
+        <div class="addon">
+          <div>
+            <h3>Business Profile Setup</h3>
+            <p>Professional business profile and online presence.</p>
+          </div>
+          <strong>From R950</strong>
+        </div>
+
+        <div class="addon">
+          <div>
+            <h3>WhatsApp Business Setup</h3>
+            <p>Business profile, catalogue and customer communication setup.</p>
+          </div>
+          <strong>R500</strong>
+        </div>
+
+        <div class="addon">
+          <div>
+            <h3>Website Care & Maintenance</h3>
+            <p>Basic updates and ongoing website support.</p>
+          </div>
+          <strong>From R499/month</strong>
+        </div>
+
+        <div class="addon">
+          <div>
+            <h3>Business Growth Support</h3>
+            <p>Ongoing digital and commercial growth assistance.</p>
+          </div>
+          <strong>From R1,999/month</strong>
+        </div>
+
+        <div class="addon">
+          <div>
+            <h3>Custom Business Solutions</h3>
+            <p>Tailored projects based on your business requirements.</p>
+          </div>
+          <strong>Custom Quote</strong>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAQ -->
+
+  <section class="faq-section">
+    <div class="container">
+
+      <div class="section-heading">
+        <div class="eyebrow">Frequently asked questions</div>
+
+        <h2>Before you get started.</h2>
+
+        <p>
+          Here are some answers to common questions about our
+          packages and services.
+        </p>
+      </div>
+
+      <div class="faq-list">
+
+        <details>
+          <summary>Who can work with Student Startup Studio?</summary>
+          <p>
+            We work with students, graduates, aspiring entrepreneurs,
+            first-time founders, professionals and existing small businesses.
+          </p>
+        </details>
+
+        <details>
+          <summary>Do I need an existing registered business?</summary>
+          <p>
+            No. You can approach us with an idea, an early-stage
+            business or an established company. The appropriate
+            service will depend on your needs.
+          </p>
+        </details>
+
+        <details>
+          <summary>How do I get started?</summary>
+          <p>
+            You can book a R699 Startup Clarity Session or contact
+            us directly to discuss one of the larger packages.
+          </p>
+        </details>
+
+        <details>
+          <summary>How long does a business launch project take?</summary>
+          <p>
+            Project timelines depend on the scope, content,
+            functionality and feedback requirements. A timeline
+            will be agreed before the project begins.
+          </p>
+        </details>
+
+        <details>
+          <summary>Do you offer payment plans?</summary>
+          <p>
+            Payment arrangements may be considered for selected
+            projects and will be confirmed in writing before work starts.
+          </p>
+        </details>
+
+        <details>
+          <summary>Can I request a service that is not listed?</summary>
+          <p>
+            Yes. Contact us with your requirements and we can
+            assess whether a suitable custom solution can be provided.
+          </p>
+        </details>
+
+        <details>
+          <summary>Does the consultation guarantee business success?</summary>
+          <p>
+            No. The consultation provides guidance and practical
+            recommendations. Business outcomes depend on execution,
+            market conditions and other factors.
+          </p>
+        </details>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+
+  <section class="cta-section">
+    <div class="container">
+
+      <div class="cta-box">
+
+        <div class="eyebrow">
+          YOUR NEXT MOVE STARTS HERE
+        </div>
+
+        <h2>Every successful business starts with a decision to begin.</h2>
+
+        <p>
+          Let's turn your business ambition into a practical plan.
+        </p>
+
+        <a href="book-consultation.html" class="btn btn-gold">
+          Book Your R699 Consultation
+        </a>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div>
+          <a href="index.html" class="logo">
+            STUDENT STARTUP <span>STUDIO</span>
+            <small>BUSINESS LAUNCH & GROWTH</small>
+          </a>
+
+          <p style="margin-top:15px;max-width:280px;">
+            Helping entrepreneurs, startups and businesses
+            build stronger foundations and pursue growth.
+          </p>
+        </div>
+
+        <div>
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="index.html#services">Services</a>
+          <a href="startup-packages.html">Startup Packages</a>
+          <a href="book-consultation.html">Book Consultation</a>
+        </div>
+
+        <div>
+          <h3>Contact</h3>
+
+          <a href="https://wa.me/27721526683" target="_blank" rel="noopener">
+            WhatsApp: +27 72 152 6683
+          </a>
+
+          <a href="https://studentstartupstudio.com">
+            studentstartupstudio.com
+          </a>
+        </div>
+
+      </div>
+
+      <div class="copyright">
+
+        <span>
+          © <span id="year"></span> Student Startup Studio. All rights reserved.
+        </span>
+
+        <span>
+          BUILD. UPGRADE. CONVERT. GROW.
+        </span>
+
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+
+  <a
+    class="whatsapp"
+    href="https://wa.me/27721526683?text=Hello%20Student%20Startup%20Studio.%20I%20would%20like%20to%20enquire%20about%20your%20packages."
+    target="_blank"
+    rel="noopener"
+    aria-label="Contact us on WhatsApp"
+  >
+    WhatsApp Us
+  </a>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
